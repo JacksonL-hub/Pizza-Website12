@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online | La Starda Pizza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>La Starda Pizza - Order Online</h1>
+  </header>
+
+  <main class="order-container">
+    <h2>Build Your Order</h2>
+
+    <form id="orderForm">
+      <div class="menu-section">
+        <h3>Pizza</h3>
+        <label>
+          <input type="checkbox" class="item" data-name="Cheese Pizza" data-price="12">
+          Cheese Pizza — $12
+        </label><br>
+        <label>
+          <input type="checkbox" class="item" data-name="Pepperoni Pizza" data-price="14">
+          Pepperoni Pizza — $14
+        </label><br>
+        <label>
+          <input type="checkbox" class="item" data-name="Veggie Pizza" data-price="13">
+          Veggie Pizza — $13
+        </label>
+      </div>
+
+      <div class="menu-section">
+        <h3>Wings</h3>
+        <label>
+          <input type="checkbox" class="item" data-name="BBQ Wings" data-price="9">
+          BBQ Wings — $9
+        </label><br>
+        <label>
+          <input type="checkbox" class="item" data-name="Buffalo Wings" data-price="9">
+          Buffalo Wings — $9
+        </label>
+      </div>
+
+      <div class="menu-section">
+        <h3>Salads</h3>
+        <label>
+          <input type="checkbox" class="item" data-name="Caesar Salad" data-price="7">
+          Caesar Salad — $7
+        </label><br>
+        <label>
+          <input type="checkbox" class="item" data-name="Garden Salad" data-price="6">
+          Garden Salad — $6
+        </label>
+      </div>
+
+      <div class="menu-section">
+        <h3>Sandwiches</h3>
+        <label>
+          <input type="checkbox" class="item" data-name="Italian Sub" data-price="8">
+          Italian Sub — $8
+        </label><br>
+        <label>
+          <input type="checkbox" class="item" data-name="Chicken Parm Sandwich" data-price="9">
+          Chicken Parm Sandwich — $9
+        </label>
+      </div>
+
+      <div class="menu-section">
+        <h3>Drinks</h3>
+        <label>
+          <input type="checkbox" class="item" data-name="Soda" data-price="2">
+          Soda — $2
+        </label><br>
+        <label>
+          <input type="checkbox" class="item" data-name="Bottled Water" data-price="1.5">
+          Bottled Water — $1.50
+        </label>
+      </div>
+
+      <div class="total">
+        <h3>Total: $<span id="total">0.00</span></h3>
+      </div>
+
+      <button type="button" id="submitOrder" class="btn">Place Order</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 La Starda Pizza</p>
+  </footer>
+
+  <script src="OnlinePizzaOrder.js"></script>
+</body>
+</html>
